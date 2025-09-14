@@ -1,0 +1,62 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: #e6eef7;
+  margin: 0;
+  padding: 0;
+}
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.status-dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: gray;
+  margin-right: 8px;
+}
+.status-dot.analyzing { background: orange; }
+.status-dot.success { background: limegreen; }
+.controls button {
+  margin-right: 10px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.controls button:disabled {
+  background: #555;
+  cursor: not-allowed;
+}
+.controls .slider-container {
+  margin-top: 10px;
+}
+.matches, .performance, .thinking {
+  margin-top: 30px;
+  padding: 15px;
+  background: #1e293b;
+  border-radius: 10px;
+}
+#selectedMatches .match-item {
+  padding: 8px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+#aiThinking {
+  max-height: 200px;
+  overflow-y: auto;
+  background: #0f172a;
+  padding: 10px;
+  border-radius: 8px;
+  font-family: monospace;
+}
+.ai-message { margin: 5px 0; }
+.ai-timestamp { color: #00d09c; margin-right: 5px; }

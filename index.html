@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Entity Pro - AI Betting System</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>⚡ Entity Pro - AI Betting System</h1>
+      <div id="statusContainer">
+        <span id="statusDot" class="status-dot"></span>
+        <span id="statusText">System loading...</span>
+      </div>
+    </header>
+
+    <section class="controls">
+      <button id="startBtn">Start Analysis</button>
+      <button id="stopBtn" disabled>Stop</button>
+      <button id="analyzeBtn">Analyze Matches</button>
+      <div class="slider-container">
+        <label for="confidenceFilter">Min Confidence: </label>
+        <input type="range" id="confidenceFilter" min="80" max="100" value="85" />
+        <span id="confidenceValue">85%</span>
+      </div>
+    </section>
+
+    <section class="matches">
+      <h2>Today's High-Confidence Matches</h2>
+      <div id="selectedMatches"></div>
+    </section>
+
+    <section class="performance">
+      <h2>Performance Tracking</h2>
+      <canvas id="performanceChart"></canvas>
+    </section>
+
+    <section class="thinking">
+      <h2>🤖 AI Thinking</h2>
+      <div id="aiThinking"></div>
+    </section>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
